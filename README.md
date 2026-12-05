@@ -9,7 +9,7 @@
 - Open Source Contributor at RayTrace.
 
 ## 🛠️ Technical Skills
-- **Programming:** Python, Aws, Java Basics
+- **Programming:** Python, AWS Cloud, Java Basics
 - **Web:** HTML, CSS, JavaScript Basics
 - **Database:** SQL
 - **Tools:** Git, GitHub, VS Code

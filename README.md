@@ -16,6 +16,8 @@
 
 ## 🚀 Projects
 - **Pancreatic Cancer Detection Using Machine Learning and Deep Learning**
+- **Calculator** – Basic arithmetic operations using Python.
+- **Number Guessing Game** – A simple number guessing game using Python.
 
 ## 🌟 Open Source Contributions
 - Contributed to [RayTrace](https://github.com/RayTrace-Inc/RayTrace)

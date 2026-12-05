@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Chandini Kadali 👋
 
-<!--
-**chandukadali30/chandukadali30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Graduate | Aspiring Software Developer
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
+- I'm interested in Software Development.
+- I'm learning Python, Java, and SQL.
+- I enjoy solving coding problems and learning new technologies.
+- Open Source Contributor at RayTrace.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+- **Programming:** Python, Aws, Java Basics
+- **Web:** HTML, CSS, JavaScript Basics
+- **Database:** SQL
+- **Tools:** Git, GitHub, VS Code
+
+## 🚀 Projects
+- **Pancreatic Cancer Detection Using Machine Learning and Deep Learning**
+
+## 🌟 Open Source Contributions
+- Contributed to [RayTrace](https://github.com/RayTrace-Inc/RayTrace)
+- Successfully merged [PR #265](https://github.com/RayTrace-Inc/RayTrace/pull/265)
+
+## 📫 Connect With Me
+- GitHub: [@chandukadali30](https://github.com/chandukadali30)
+
+---
+⭐ Thanks for visiting my profile!
